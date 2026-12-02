@@ -1,0 +1,14 @@
+# .NET build / IDE outputs
+bin/
+obj/
+publish/
+release/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Local generated runtime artifacts
+StandUpBuddy.ico
+crash.log
